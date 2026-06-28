@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Analysis cache (ArchViz writes graph JSON here when analyzing a repo)
+.archviz/
+
+# Test / coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Env
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Claude Code personal/local (team config IS committed)
+.claude/settings.local.json
+.claude/agent-memory-local/
