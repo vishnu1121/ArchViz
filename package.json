@@ -14,6 +14,8 @@
     "lint": "biome check .",
     "format": "biome format --write .",
     "dev": "pnpm --filter @archviz/web dev",
+    "server": "pnpm --filter @archviz/server dev",
+    "start": "pnpm -r build && node packages/server/dist/index.js",
     "analyze": "pnpm --filter @archviz/analyzer exec archviz"
   },
   "devDependencies": {
